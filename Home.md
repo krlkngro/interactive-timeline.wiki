@@ -1,7 +1,7 @@
 Welcome to the interactive-timeline wiki!
 
 
-Requirements  
+**Requirements  **
 Timeline content  
 * As a creator, I want to add cells, so the timeline is divided into events.
 * As a creator, I want to add text into cells, so visitors could read new information.
@@ -12,12 +12,12 @@ Editing timeline structure
 * As a creator, I want to see a preview of the timeline, so I can see how the result would look like.
 * As a creator, I want to edit already saved cells, so I can correct misspelled words.
 * As a creator, I want to delete already saved cells, so I can get rid of unwanted content.
-* As a creator, I want to have the opportunity to rearrange some cells, so I do not have to insert them from the start in the sequence I would like to see them.
+* As a creator, I want to have the opportunity to rearrange some cells, so I do not have to insert them from the start in the sequence I would like to see them.  
 Working with saved timeline
 * As a creator, I want to save the created timeline in a file, so I can use the timeline in my webpage.
 * As a creator, I want to open the saved timeline, so I can edit it.
 * As a creator, I want a program to ask me if I really want to quit without saving timeline, so I would avoid a situation where I lose all my results, not intentionally.
-Timeline appearance
+Timeline appearance  
 * As a visitor, I want to be able to open a picture, so I can watch it closer.
 * As a visitor, I want the videos to play correctly, so I can watch and pause it without problems.
 * As a visitor, I want a "see more" button for cells that have a lot of content (more than 75 words), so I would not have to scroll long texts and this would seem more compact.
@@ -25,9 +25,9 @@ Timeline appearance
 * As a creator, I want to choose if there are dates or just lines shown on timeline at the places where new cells start, because sometimes the date is not important but only the sequence. 
 Packing cells
 * As a visitor, I want to be able pack-unpack a cell, so after reading I could mark it to myself that this one is read.
-As a creator, I want to decide if a whole timeline is packed or unpacked by default, so the timeline could better match with a situation.
-
-Non-func
+As a creator, I want to decide if a whole timeline is packed or unpacked by default, so the timeline could better match with a situation.  
+  
+**Non-functional**
 1. Following UT style requirements
 2. Saved timeline should be able to nest into a web page easily.
 3. Editor program should open in 5 sec.
