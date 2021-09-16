@@ -1,7 +1,9 @@
 # Functional 
 ## Timeline content 
 * As a creator, I want to add cells, so the timeline is divided into events.  
-  *  gf
+  *  There is a button for adding new cell. After clicking there should open a cell editor.
+  *  In editor is possible to add content.
+  *  There is a button for saving content. After clicking the content from editor 
  
 * As a creator, I want to add text into cells, so visitors could read new information.
 * As a creator I want to form text, so the texts would not be boring and plain.
