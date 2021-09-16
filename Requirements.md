@@ -15,6 +15,11 @@
   
 ## Editing timeline structure  
 * As a creator, I want to see a preview of the timeline, so I can see how the result would look like.
+  * There is a windows next to the timeline editor with a preview.
+  * The preview updates always after editing, adding or removing a cell or rearranging cells.
+  * The videos are playable.
+  * The cells are packable and unpackable.
+  * "See more" in a cell is clickable and cell would expand.
 * As a creator, I want to edit already saved cells, so I can correct misspelled words.
 * As a creator, I want to delete already saved cells, so I can get rid of unwanted content.
 * As a creator, I want to have the opportunity to rearrange some cells, so I do not have to insert them from the start in the sequence I would like to see them.  
@@ -28,12 +33,12 @@
 * As a visitor, I want to be able to open a picture, so I can watch it closer.
 * As a visitor, I want the videos to play correctly, so I can watch and pause it without problems.
 * As a visitor, I want a "see more" button for cells that have a lot of content (more than 75 words), so I would not have to scroll long texts and this would seem more compact.
-* As a visitor, I want to be able pack-unpack all cells with one click, so I do not have to do it one-by-one.
 * As a creator, I want to choose if there are dates or just lines shown on timeline at the places where new cells start, because sometimes the date is not important but only the sequence.   
   
 ## Packing cells
+* As a visitor, I want to be able pack-unpack all cells with one click, so I do not have to do it one-by-one.
 * As a visitor, I want to be able pack-unpack a cell, so after reading I could mark it to myself that this one is read.
-As a creator, I want to decide if a whole timeline is packed or unpacked by default, so the timeline could better match with a situation.  
+* As a creator, I want to decide if a whole timeline is packed or unpacked by default, so the timeline could better match with a situation.  
   
 # Non-functional
 *  Following UT style requirements
