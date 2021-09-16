@@ -1,7 +1,7 @@
 # Functional 
 ## Timeline content 
 * As a creator, I want to add cells, so the timeline is divided into events.  
-*  gf
+  *  gf
  
 * As a creator, I want to add text into cells, so visitors could read new information.
 * As a creator I want to form text, so the texts would not be boring and plain.
