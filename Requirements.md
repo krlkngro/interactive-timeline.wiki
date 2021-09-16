@@ -15,11 +15,11 @@
   
 ## Editing timeline structure  
 * As a creator, I want to see a preview of the timeline, so I can see how the result would look like.  
-  * There is a windows next to the timeline editor with a preview.
-  * The preview updates always after editing, adding or removing a cell or rearranging cells.
-  * The videos are playable.
-  * The cells are packable and unpackable.
-  * "See more" in a cell is clickable and cell would expand.  
+  *  There is a windows next to the timeline editor with a preview.
+  *  The preview updates always after editing, adding or removing a cell or rearranging cells.
+  *  The videos are playable.
+  *  The cells are packable and unpackable.
+  *  "See more" in a cell is clickable and cell would expand.  
 * As a creator, I want to edit already saved cells, so I can correct misspelled words.
 * As a creator, I want to delete already saved cells, so I can get rid of unwanted content.
 * As a creator, I want to have the opportunity to rearrange some cells, so I do not have to insert them from the start in the sequence I would like to see them.  
