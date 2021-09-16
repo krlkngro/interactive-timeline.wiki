@@ -20,6 +20,7 @@
   *  The videos are playable.
   *  The cells are packable and unpackable.
   *  "See more" in a cell is clickable and cell would expand.  
+  
 * As a creator, I want to edit already saved cells, so I can correct misspelled words.
 * As a creator, I want to delete already saved cells, so I can get rid of unwanted content.
 * As a creator, I want to have the opportunity to rearrange some cells, so I do not have to insert them from the start in the sequence I would like to see them.  
