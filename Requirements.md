@@ -3,6 +3,7 @@
 * As a creator, I want to add cells, so the timeline is divided into events.  
   *  In the timeline editor there are a button that adds a new cell. (Design and position of this button is not determined)
   *  A process of adding new cell starts once the user click the button.
+  *  A cell editor and a save button appear once the user starts the process of adding new cell.
   *  In a opened cell editor the user can insert content as a text.
   *  Appeared save button saves cell editor content in a file.
   *  Empty cell editor would not be saved even after clicking save button.
