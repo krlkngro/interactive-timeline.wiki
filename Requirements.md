@@ -1,9 +1,12 @@
 # Functional 
 ## Timeline content 
 * As a creator, I want to add cells, so the timeline is divided into events.  
-  *  There is a button for adding a new cell. After clicking there should open a cell editor.
-  *  In the cell editor is possible to add content.
-  *  There is a button for saving content. After clicking the content from editor 
+  *  In the timeline editor there are a button that adds a new cell. (Design and position of this button is not determined)
+  *  A process of adding new cell starts once the user click the button.
+  *  In a opened cell editor the user can insert text.
+  *  Appeared save button saves cell editor content in a file.
+  *  Empty cell editor would not be saved even after clicking save button.
+  *  After clicking save button, the cell editor disappears.
  
 * As a creator, I want to add text into cells, so visitors could read new information.
 * As a creator I want to form text, so the texts would not be boring and plain.
