@@ -6,8 +6,8 @@
   *  A cell editor and a save button appear once the user starts the process of adding new cell.
   *  In a opened cell editor the user can insert content as a text.
   *  Appeared save button saves cell editor content in a file.
-  *  Empty cell editor would not be saved even after clicking save button.
-  *  After clicking save button, the cell editor disappears.
+  *  Content of empty cell editor would not be saved even after clicking save button.
+  *  The process of adding new cell ends after saving and appeared editor and button disappear.
  
 * As a creator, I want to add text into cells, so visitors could read new information.
 * As a creator I want to form text, so the texts would not be boring and plain.
