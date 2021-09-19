@@ -1,6 +1,6 @@
 # Functional 
 ## Timeline content 
-#### **FR-1:** As a creator, I want to add cells, so the timeline is divided into events.  
+#### **FR-1:** As a creator, I want to add cells, so the timeline is divided into events. [Issue #19](https://github.com/krlkngro/interactive-timeline/issues/19)  
   *  In the timeline editor there exist an "Add" button that adds a new cell. (Design, text and position of this button is not determined)
   *  A cell editor and a save button appear once the user clicked "Add" button.
   *  In a opened cell editor the user can insert content as a text.
@@ -9,13 +9,13 @@
   *  Added cell is visible in a preview.
   *  After saving cell, appeared editor and save button disappear.
  
-#### **FR-2:** As a creator, I want to add text into cells, so visitors could read new information.
-#### **FR-3:** As a creator I want to form text, so the texts would not be boring and plain.
-#### **FR-4:** As a creator, I want to add pictures into cells, so I can add more illustrative content.
-#### **FR-5:** As a creator, I want to add videos into cells, so I can add more illustrative content.
+#### **FR-2:** As a creator, I want to add text into cells, so visitors could read new information. [Issue #20](https://github.com/krlkngro/interactive-timeline/issues/20)
+#### **FR-3:** As a creator I want to form text, so the texts would not be boring and plain. [Issue #26](https://github.com/krlkngro/interactive-timeline/issues/26)
+#### **FR-4:** As a creator, I want to add pictures into cells, so I can add more illustrative content. [Issue #21](https://github.com/krlkngro/interactive-timeline/issues/21)
+#### **FR-5:** As a creator, I want to add videos into cells, so I can add more illustrative content. [Issue #27](https://github.com/krlkngro/interactive-timeline/issues/27)
   
 ## Editing timeline structure  
-#### **FR-6:** As a creator, I want to see a preview of the timeline, so I can see how the result would look like.  
+#### **FR-6:** As a creator, I want to see a preview of the timeline, so I can see how the result would look like. [Issue #22](https://github.com/krlkngro/interactive-timeline/issues/22) [Issue #23](https://github.com/krlkngro/interactive-timeline/issues/23)
   *  There is a windows next to the timeline editor with a preview.
   *  The preview window can be closed.
   *  There exists a button to open preview window on timeline editor.
@@ -24,25 +24,25 @@
   *  The cells are packable and unpackable.
   *  "See more" in a cell is clickable and cell would expand.  
   
-#### **FR-7:** As a creator, I want to edit already saved cells, so I can correct misspelled words.
-#### **FR-8:** As a creator, I want to delete already saved cells, so I can get rid of unwanted content.
-#### **FR-9:** As a creator, I want to have the opportunity to rearrange some cells, so I do not have to insert them from the start in the sequence I would like to see them.  
+#### **FR-7:** As a creator, I want to edit already saved cells, so I can correct misspelled words. [Issue #28](https://github.com/krlkngro/interactive-timeline/issues/28)
+#### **FR-8:** As a creator, I want to delete already saved cells, so I can get rid of unwanted content. [Issue #29](https://github.com/krlkngro/interactive-timeline/issues/29)
+#### **FR-9:** As a creator, I want to have the opportunity to rearrange some cells, so I do not have to insert them from the start in the sequence I would like to see them. [Issue #33](https://github.com/krlkngro/interactive-timeline/issues/33)
   
 ## Working with saved timeline
-#### **FR-10:** As a creator, I want to save the created timeline in a file, so I can use the timeline in my webpage.
-#### **FR-11:** As a creator, I want to open the saved timeline, so I can edit it.
-#### **FR-12:** As a creator, I want a program to ask me if I really want to quit without saving timeline, so I would avoid a situation where I lose all my results, not intentionally.  
+#### **FR-10:** As a creator, I want to save the created timeline in a file, so I can use the timeline in my webpage. [Issue #24](https://github.com/krlkngro/interactive-timeline/issues/24)
+#### **FR-11:** As a creator, I want to open the saved timeline, so I can edit it. [Issue #25](https://github.com/krlkngro/interactive-timeline/issues/25)
+#### **FR-12:** As a creator, I want a program to ask me if I really want to quit without saving timeline, so I would avoid a situation where I lose all my results, not intentionally. [Issue #30](https://github.com/krlkngro/interactive-timeline/issues/30)
   
 ## Timeline appearance  
-#### **FR-13:** As a visitor, I want to be able to open a picture, so I can watch it closer.
-#### **FR-14:** As a visitor, I want the videos to play correctly, so I can watch and pause it without problems.
-#### **FR-15:** As a visitor, I want a "see more" button for cells that have a lot of content (more than 75 words), so I would not have to scroll long texts and this would seem more compact.
-#### **FR-16:** As a creator, I want to choose if there are dates or just lines shown on timeline at the places where new cells start, because sometimes the date is not important but only the sequence.   
+#### **FR-13:** As a visitor, I want to be able to open a picture, so I can watch it closer. [Issue #31](https://github.com/krlkngro/interactive-timeline/issues/31)
+#### **FR-14:** As a visitor, I want the videos to play correctly, so I can watch and pause it without problems. [Issue #32](https://github.com/krlkngro/interactive-timeline/issues/32)
+#### **FR-15:** As a visitor, I want a "see more" button for cells that have a lot of content (more than 75 words), so I would not have to scroll long texts and this would seem more compact. [Issue #34](https://github.com/krlkngro/interactive-timeline/issues/34)
+#### **FR-16:** As a creator, I want to choose if there are dates or just lines shown on timeline at the places where new cells start, because sometimes the date is not important but only the sequence. [Issue #35](https://github.com/krlkngro/interactive-timeline/issues/35)   
   
 ## Packing cells
-#### **FR-17:** As a visitor, I want to be able pack-unpack all cells with one click, so I do not have to do it one-by-one.
-#### **FR-18:** As a visitor, I want to be able pack-unpack a cell, so after reading I could mark it to myself that this one is read.
-#### **FR-19:** As a creator, I want to decide if a whole timeline is packed or unpacked by default, so the timeline could better match with a situation.  
+#### **FR-17:** As a visitor, I want to be able pack-unpack all cells with one click, so I do not have to do it one-by-one. [Issue #36](https://github.com/krlkngro/interactive-timeline/issues/36)
+#### **FR-18:** As a visitor, I want to be able pack-unpack a cell, so after reading I could mark it to myself that this one is read. [Issue #37](https://github.com/krlkngro/interactive-timeline/issues/37)
+#### **FR-19:** As a creator, I want to decide if a whole timeline is packed or unpacked by default, so the timeline could better match with a situation. [Issue #38](https://github.com/krlkngro/interactive-timeline/issues/38)
   
 # Non-functional
 #### **NFR-1:**  Following UT style requirements
