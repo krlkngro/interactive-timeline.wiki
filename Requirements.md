@@ -17,6 +17,8 @@
 ## Editing timeline structure  
 #### **FR-6:** As a creator, I want to see a preview of the timeline, so I can see how the result would look like.  
   *  There is a windows next to the timeline editor with a preview.
+  *  The preview window can be closed.
+  *  There exists a button to open preview window on timeline editor.
   *  The preview updates always after editing, adding or removing a cell or rearranging cells.
   *  The videos are playable.
   *  The cells are packable and unpackable.
