@@ -47,14 +47,14 @@
 # Non-functional
 #### **NFR-1:**  A timeline appearance should follow UT style requirements, so the timeline would fit the overall picture. 
 #### **NFR-2:**  Saved timeline should be able to nest into a web page easily, so the timeline would be easy to used with other UT department webpages.
-#### **NFR-3:**  Editor program should open in 5 sec at least 3 times out of 5.
-#### **NFR-4:**  Changes in preview after saving a cell or rearranging cells should be displayed in 3 seconds at least 8 times out of 10.
-#### **NFR-5:**  Timeline saving should take max 3 sec at least 4 times out of 6.
-#### **NFR-6:**  Cells should pack-unpack themselves in 1 sec 8 times out of 10.
-#### **NFR-7:**  At least 90% percent of creators(that see the software for first time) are able to make a simple timeline. 
+#### **NFR-3:**  Editor program should open in 5 sec at least 9 times out of 10, so a creator should not wait long time to start creating a timeline.
+#### **NFR-4:**  Changes in preview after saving a cell or rearranging cells should be displayed in 3 seconds at least 8 times out of 10, so a creator could see new changes quite fast.
+#### **NFR-5:**  Timeline saving should take max 3 sec at least 7 times out of 10, so a creator can faster implement the timeline into a webpage.
+#### **NFR-6:**  Cells should pack-unpack themselves in 1 sec 8 times out of 10, so the visitor would not lose interest of timeline too soon.
+#### **NFR-7:**  At least 3 creators(that see the software for first time) out of 4 are able to make a simple timeline. This would be a sign, that almost everybody is capable to learn this program fast.
 #### **NFR-8:**  A visitor should be able to see at least 4 cells at the same time on a web page, if cells are not opened by “see more” and are not packed, so the visitor see optimal amount of new information.
-#### **NFR-9:**  A program should open a saved timeline and show a preview of that in 5 sec at least 4 times out of 6. Testing would include different sizes of timelines.
+#### **NFR-9:**  A program should open a saved timeline and show a preview of that in 5 sec at least 7 times out of 10, so it would not take too much time to make a small change if needed. Testing would include different sizes of timelines.
 #### **Architectural choices** (They may change over time)
-  *  Java for backend
+  *  Java for for the application
   *  JavaFX for GUI
-  *  HTML/Javascript/JQuery for creating and displaying timeline.
+  *  HTML/Javascript/JQuery for displaying timeline.
