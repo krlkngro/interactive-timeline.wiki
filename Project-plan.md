@@ -3,7 +3,7 @@
 ## Roles in project
 
 * Project manager - Maiken Veedla
-* Wiki and documentation management - 
+* Wiki and documentation management - Anna Talas
 * Managing communication with client - Maiken Veedla
 * Backend developers - Kaarel Kangro, Anna Talas
 * Frontend developers -
