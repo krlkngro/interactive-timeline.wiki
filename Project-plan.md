@@ -4,7 +4,8 @@
 
 * Project manager -
 * Wiki and documentation management - 
-* Backend developers -
+* Managing communication with client - Maiken Veedla
+* Backend developers - Kaarel Kangro
 * Frontend developers -
 
 ## Communication
