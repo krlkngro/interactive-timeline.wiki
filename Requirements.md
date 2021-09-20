@@ -22,7 +22,7 @@
   *  The preview updates always after editing, adding or removing a cell or rearranging cells.
   *  The videos are playable.
   *  The cells are packable and unpackable.
-  *  "See more" in a cell is clickable and cell will expand the cell content.  
+  *  "See more" in a cell is clickable and once clicked will expand the cell content.  
   
 #### **FR-7:** As a creator, I want to edit already saved cells, so I can correct misspelled words. [Issue #28](https://github.com/krlkngro/interactive-timeline/issues/28)
 #### **FR-8:** As a creator, I want to delete already saved cells, so I can get rid of unwanted content. [Issue #29](https://github.com/krlkngro/interactive-timeline/issues/29)
