@@ -6,10 +6,15 @@
   *  In the opened cell editor the user can insert content as a text.
   *  The save button saves cell editor content.
   *  Content of empty cell editor would not be saved even after clicking save button.
+  *  Added cell is visible in a list of cells.
   *  Added cell is visible in a preview.
   *  After saving cell, the editor and save button disappear.
  
 #### **FR-2:** As a creator, I want to add text into cells, so visitors could read new information. [Issue #20](https://github.com/krlkngro/interactive-timeline/issues/20)
+  *  There exists a opportunity to add cells.
+  *  In the cell editor user can write a text.
+  *  Saved cell is visible with written text in a preview.
+
 #### **FR-3:** As a creator I want to format text, so the texts would not be boring and plain. [Issue #26](https://github.com/krlkngro/interactive-timeline/issues/26)
 #### **FR-4:** As a creator, I want to add pictures into cells, so I can add more illustrative content. [Issue #21](https://github.com/krlkngro/interactive-timeline/issues/21)
 #### **FR-5:** As a creator, I want to add videos into cells, so I can add more illustrative content. [Issue #27](https://github.com/krlkngro/interactive-timeline/issues/27)
@@ -25,7 +30,16 @@
   *  "See more" in a cell is clickable and once clicked will expand the cell content.  
   
 #### **FR-7:** As a creator, I want to edit already saved cells, so I can correct misspelled words. [Issue #28](https://github.com/krlkngro/interactive-timeline/issues/28)
+  *  There is a edit button next to each cell that opens a cell editor.
+  *  In the opened cell editor an user can edit content.
+  *  Saved changes are visible in a preview.
+
 #### **FR-8:** As a creator, I want to delete already saved cells, so I can get rid of unwanted content. [Issue #29](https://github.com/krlkngro/interactive-timeline/issues/29)
+  *  There is a delete button next to each cell.
+  *  Clicking on the button asks for confirmation.
+  *  Deleted cell disappears from a list of cells.
+  *  Deleted cell disappears from a preview.
+
 #### **FR-9:** As a creator, I want to have the opportunity to rearrange some cells, so I do not have to insert them from the start in the sequence I would like to see them. [Issue #33](https://github.com/krlkngro/interactive-timeline/issues/33)
   
 ## Working with saved timeline
@@ -46,7 +60,7 @@
   
 # Non-functional
 #### **NFR-1:**  As an employee of UT, I want the timeline appearance to follow UT style requirements, so the timeline would fit the overall picture. 
-#### **NFR-2:**  As an administrator of the university homepages, I want a saved timeline to be able to nest into a web page easily, so the timeline would be easy to use in UT department webpages.
+#### **NFR-2:**  As an administrator of the university homepages, I want a saved timeline to be able to nest into a web page in 10 minutes, so the timeline implementation would not take long.
 #### **NFR-3:**  As a timeline creator, I want the editor program to open in 5 sec or less at least 9 times out of 10, so I don't have to wait a long time to start creating a timeline.
 #### **NFR-4:**  As a timeline creator, I want the changes in preview after saving a cell or rearranging cells to be displayed in 3 seconds or less at least 8 times out of 10, so I can quickly see what my changes look like.
 #### **NFR-5:**  As a timeline creator, I want the timeline saving to take 3 seconds or less at least 7 times out of 10, so I can faster implement the timeline into a webpage.
