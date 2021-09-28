@@ -11,13 +11,22 @@
   *  After saving cell, the editor and save button disappear.
  
 #### **FR-2:** As a creator, I want to add text into cells, so visitors could read new information. [Issue #20](https://github.com/krlkngro/interactive-timeline/issues/20)
-  *  There exists a opportunity to add cells.
   *  In the cell editor user can write a text.
   *  Saved cell is visible with written text in a preview.
 
 #### **FR-3:** As a creator I want to format text, so the texts would not be boring and plain. [Issue #26](https://github.com/krlkngro/interactive-timeline/issues/26)
+  *  There is a bar with text customization buttons in a cell editor.
+  *  --
+  *  Saved formatted text is visible in a preview. 
+
 #### **FR-4:** As a creator, I want to add pictures into cells, so I can add more illustrative content. [Issue #21](https://github.com/krlkngro/interactive-timeline/issues/21)
+  *  There is a button for adding pictures in a cell editor.
+  *  A box picture adder opens once the user clicked the button.
+  *  
+  *  A cell editor and a save button appear once the user clicked "Add" button.
+
 #### **FR-5:** As a creator, I want to add videos into cells, so I can add more illustrative content. [Issue #27](https://github.com/krlkngro/interactive-timeline/issues/27)
+  *  *  There is a button for adding videos in a cell editor.
   
 ## Editing timeline structure  
 #### **FR-6:** As a creator, I want to see a preview of the timeline, so I can see how the result would look like. [Issue #22](https://github.com/krlkngro/interactive-timeline/issues/22) [Issue #23](https://github.com/krlkngro/interactive-timeline/issues/23)
@@ -41,9 +50,15 @@
   *  Deleted cell disappears from a preview.
 
 #### **FR-9:** As a creator, I want to have the opportunity to rearrange some cells, so I do not have to insert them from the start in the sequence I would like to see them. [Issue #33](https://github.com/krlkngro/interactive-timeline/issues/33)
+  *  There is a checkbox, where a user can choose that he/she wants to queue cells by himself/herself.
+  *  There are arrows next to each cells so the user can change positions of the cells.
+  *  Cells swap places.
+  *  The changes of rearranging cells are visible in a preview.
   
 ## Working with saved timeline
 #### **FR-10:** As a creator, I want to save the created timeline in a file, so I can use the timeline in my webpage. [Issue #24](https://github.com/krlkngro/interactive-timeline/issues/24)
+  *  
+
 #### **FR-11:** As a creator, I want to open the saved timeline, so I can edit it. [Issue #25](https://github.com/krlkngro/interactive-timeline/issues/25)
 #### **FR-12:** As a creator, I want the program to ask me if I really want to quit without saving timeline, so I could avoid a situation where I unintentionally lose all my progress. [Issue #30](https://github.com/krlkngro/interactive-timeline/issues/30)
   
