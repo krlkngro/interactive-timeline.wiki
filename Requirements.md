@@ -57,19 +57,48 @@
   
 ## Working with saved timeline
 #### **FR-10:** As a creator, I want to save the created timeline in a file, so I can use the timeline in my webpage. [Issue #24](https://github.com/krlkngro/interactive-timeline/issues/24)
-  *  
+  *  There is a "Save" button for saving current timeline in the program toolbar.
+  *  A file manager opens once a user clicked "Save" button.
+  *  In the file manager the user can choose where to save timeline.
+  *  After saving appear timeline related files in a given folder.
 
 #### **FR-11:** As a creator, I want to open the saved timeline, so I can edit it. [Issue #25](https://github.com/krlkngro/interactive-timeline/issues/25)
+  *  There is a "Open" button for open files in the program toolbar.
+  *  A file manager opens once a user clicked "Open" button.
+  *  The user choose a saved timeline location.
+  *  Saved timeline is visible in a preview.
+  *  Saved time is editable in the program.
+
 #### **FR-12:** As a creator, I want the program to ask me if I really want to quit without saving timeline, so I could avoid a situation where I unintentionally lose all my progress. [Issue #30](https://github.com/krlkngro/interactive-timeline/issues/30)
+  *  There is a "X" button to close the program.
+  *  There would a confirmation dialog if timeline has unsaved changes.
+  *  Opened dialog has "Quit" button.
+  *  Timeline last changes would not be saved if the user clicks "Quit" button.
+  *  Opened dialog has "Cancel" button.
+  *  The user returns to the program, if he/she clicks "Cancel" button.
+  *  There would not a confirmation dialog if timeline has not unsaved changes.
   
 ## Timeline appearance  
 #### **FR-13:** As a visitor, I want to be able to open a picture, so I can watch it closer. [Issue #31](https://github.com/krlkngro/interactive-timeline/issues/31)
+  *  There is a picture in a timeline cell.
+  *  The picture is clickable.
+  *  The picture opens in a small window, that overlays the timeline.
+  *  There is "X" button for closing the small window.
+
 #### **FR-14:** As a visitor, I want the videos to play correctly, so I can watch and pause it without problems. [Issue #32](https://github.com/krlkngro/interactive-timeline/issues/32)
+
 #### **FR-15:** As a visitor, I want a "see more" button for cells that have a lot of content (more than 75 words), so I would not have to scroll long texts and this would seem more compact. [Issue #34](https://github.com/krlkngro/interactive-timeline/issues/34)
-#### **FR-16:** As a creator, I want to choose if there are dates or just lines shown on timeline at the places where new cells start, because sometimes the date is not important but only the sequence. [Issue #35](https://github.com/krlkngro/interactive-timeline/issues/35)   
+  *  There is a clickable "see more" text at the end of cell text.
+  *  The cell shows hidden content once a user clicked "see more".
+
+#### **FR-16:** As a creator, I want to choose if there are dates or just lines shown on timeline at the places where new cells start, because sometimes the date is not important but only the sequence. [Issue #35](https://github.com/krlkngro/interactive-timeline/issues/35) 
+  *  There is a toggle button.
+  *  A user can choose on the toggle button "Show years" or "Show lines".  
   
 ## Packing cells
 #### **FR-17:** As a visitor, I want to be able pack-unpack all cells with one click, so I do not have to do it one-by-one. [Issue #36](https://github.com/krlkngro/interactive-timeline/issues/36)
+  *  
+
 #### **FR-18:** As a visitor, I want to be able pack-unpack a cell, so after reading I could mark it to myself that this one is read. [Issue #37](https://github.com/krlkngro/interactive-timeline/issues/37)
 #### **FR-19:** As a creator, I want to decide if a whole timeline is packed or unpacked by default, so the timeline could better match with a situation. [Issue #38](https://github.com/krlkngro/interactive-timeline/issues/38)
   
