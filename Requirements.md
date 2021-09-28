@@ -73,6 +73,7 @@
   *  A file manager opens once a user clicked "Save" button.
   *  In the file manager the user can choose where to save timeline.
   *  After saving timeline related files appear in a given folder.
+  *  A notification windows opens after the timeline was successfully saved.
 
 #### **FR-11:** As a creator, I want to open the saved timeline, so I can edit it. [Issue #25](https://github.com/krlkngro/interactive-timeline/issues/25)
   *  There is a "Open" button for open files in the program toolbar.
@@ -133,7 +134,7 @@
 #### **NFR-2:**  As an administrator of the university homepages, I want a saved timeline to be able to nest into a web page in 10 minutes, so the timeline implementation would not take long.
 #### **NFR-3:**  As a timeline creator, I want the editor program to open in 5 sec or less at least 9 times out of 10, so I don't have to wait a long time to start creating a timeline.
 #### **NFR-4:**  As a timeline creator, I want the changes in preview after saving a cell or rearranging cells to be displayed in 3 seconds or less at least 8 times out of 10, so I can quickly see what my changes look like.
-#### **NFR-5:**  As a timeline creator, I want the timeline saving to take 3 seconds or less at least 7 times out of 10, so I can faster implement the timeline into a webpage.
+#### **NFR-5:**  As a timeline creator, I want the timeline saving to take 3 seconds or less from clicking the "Save" button to receiving notification about successful saving at least 7 times out of 10, so I can faster implement the timeline into a webpage.
 #### **NFR-6:**  As a viewer of the timeline, I want cells to pack-unpack themselves in 1 sec or less at least 8 times out of 10, so that I would not have to wait long to see the information that I want.
 #### **NFR-7:**  At least 3 creators(that see the software for first time) out of 4 are able to make a simple timeline. This would be a sign, that almost everybody is capable to learn this program fast.
 #### **NFR-8:**  As a viewer of the timeline, I want to be able to see at least 4 cells at the same time on a web page if cells are not opened by “see more” and are not packed, so that I can see an optimal amount of new information.
