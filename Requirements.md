@@ -11,22 +11,30 @@
   *  After saving cell, the editor and save button disappear.
  
 #### **FR-2:** As a creator, I want to add text into cells, so visitors could read new information. [Issue #20](https://github.com/krlkngro/interactive-timeline/issues/20)
-  *  In the cell editor user can write a text.
-  *  Saved cell is visible with written text in a preview.
+  *  In a cell editor user can write a text.
+  *  Saved text in the cell is visible in a preview.
 
 #### **FR-3:** As a creator I want to format text, so the texts would not be boring and plain. [Issue #26](https://github.com/krlkngro/interactive-timeline/issues/26)
   *  There is a bar with text customization buttons in a cell editor.
-  *  --
   *  Saved formatted text is visible in a preview. 
 
 #### **FR-4:** As a creator, I want to add pictures into cells, so I can add more illustrative content. [Issue #21](https://github.com/krlkngro/interactive-timeline/issues/21)
   *  There is a button for adding pictures in a cell editor.
-  *  A box picture adder opens once the user clicked the button.
-  *  
-  *  A cell editor and a save button appear once the user clicked "Add" button.
+  *  A window opens once the user clicked the button.
+  *  There is a "Select picture" button.
+  *  *  A file manager opens once the user clicked "Select picture" button.
+  *  *  The user can choose the picture he/she needs.
+  *  There is a textfield for entering a title of the picture.
+  *  There is a "Save" button for inserting picture in the cell editor.
 
 #### **FR-5:** As a creator, I want to add videos into cells, so I can add more illustrative content. [Issue #27](https://github.com/krlkngro/interactive-timeline/issues/27)
-  *  *  There is a button for adding videos in a cell editor.
+  *  There is a button for adding videos in a cell editor.
+  *  A window opens once the user clicked the button.
+  *  There is a "Select video" button.
+  *  *  A file manager opens once the user clicked "Select video" button.
+  *  *  The user can choose the video he/she needs.
+  *  There is a textfield for entering a title of the picture.
+  *  There is a "Save" button for inserting picture in the cell editor.
   
 ## Editing timeline structure  
 #### **FR-6:** As a creator, I want to see a preview of the timeline, so I can see how the result would look like. [Issue #22](https://github.com/krlkngro/interactive-timeline/issues/22) [Issue #23](https://github.com/krlkngro/interactive-timeline/issues/23)
