@@ -22,19 +22,23 @@
   *  There is a button for adding pictures in a cell editor.
   *  A window opens once the user clicked the button.
   *  There is a "Select picture" button.
-  *  *  A file manager opens once the user clicked "Select picture" button.
-  *  *  The user can choose the picture he/she needs.
   *  There is a textfield for entering a title of the picture.
   *  There is a "Save" button for inserting picture in the cell editor.
+  *  A file manager opens once the user clicked "Select picture" button.
+  *  The user can choose the picture he/she needs.
+  *  After saving added picture is visible in a preview.
+
 
 #### **FR-5:** As a creator, I want to add videos into cells, so I can add more illustrative content. [Issue #27](https://github.com/krlkngro/interactive-timeline/issues/27)
   *  There is a button for adding videos in a cell editor.
   *  A window opens once the user clicked the button.
   *  There is a "Select video" button.
-  *  *  A file manager opens once the user clicked "Select video" button.
-  *  *  The user can choose the video he/she needs.
+  *  A file manager opens once the user clicked "Select video" button.
   *  There is a textfield for entering a title of the picture.
   *  There is a "Save" button for inserting picture in the cell editor.
+  *  The user can choose the video he/she needs.
+  *  After saving added video is playable in a preview.
+
   
 ## Editing timeline structure  
 #### **FR-6:** As a creator, I want to see a preview of the timeline, so I can see how the result would look like. [Issue #22](https://github.com/krlkngro/interactive-timeline/issues/22) [Issue #23](https://github.com/krlkngro/interactive-timeline/issues/23)
@@ -51,7 +55,7 @@
   *  In the opened cell editor an user can edit content.
   *  Saved changes are visible in a preview.
 
-#### **FR-8:** As a creator, I want to delete already saved cells, so I can get rid of unwanted content. [Issue #29](https://github.com/krlkngro/interactive-timeline/issues/29)
+#### **FR-8:** As a creator, I want to delete already saved, so I can get rid of unwanted content. [Issue #29](https://github.com/krlkngro/interactive-timeline/issues/29)
   *  There is a delete button next to each cell.
   *  Clicking on the button asks for confirmation.
   *  Deleted cell disappears from a list of cells.
@@ -68,22 +72,22 @@
   *  There is a "Save" button for saving current timeline in the program toolbar.
   *  A file manager opens once a user clicked "Save" button.
   *  In the file manager the user can choose where to save timeline.
-  *  After saving appear timeline related files in a given folder.
+  *  After saving timeline related files appear in a given folder.
 
 #### **FR-11:** As a creator, I want to open the saved timeline, so I can edit it. [Issue #25](https://github.com/krlkngro/interactive-timeline/issues/25)
   *  There is a "Open" button for open files in the program toolbar.
   *  A file manager opens once a user clicked "Open" button.
   *  The user choose a saved timeline location.
-  *  Saved timeline is visible in a preview.
-  *  Saved time is editable in the program.
+  *  Opened timeline is visible in a preview.
+  *  Opened time is editable in the program.
 
 #### **FR-12:** As a creator, I want the program to ask me if I really want to quit without saving timeline, so I could avoid a situation where I unintentionally lose all my progress. [Issue #30](https://github.com/krlkngro/interactive-timeline/issues/30)
-  *  There is a "X" button to close the program.
-  *  There would a confirmation dialog if timeline has unsaved changes.
+  *  There is a "X" button for closing the program.
+  *  There is a confirmation dialog once a user clicked "X" button and timeline has unsaved changes.
   *  Opened dialog has "Quit" button.
   *  Timeline last changes would not be saved if the user clicks "Quit" button.
   *  Opened dialog has "Cancel" button.
-  *  The user returns to the program, if he/she clicks "Cancel" button.
+  *  The user returns to the program, if the user clicks "Cancel" button.
   *  There would not a confirmation dialog if timeline has not unsaved changes.
   
 ## Timeline appearance  
@@ -94,14 +98,20 @@
   *  There is "X" button for closing the small window.
 
 #### **FR-14:** As a visitor, I want the videos to play correctly, so I can watch and pause it without problems. [Issue #32](https://github.com/krlkngro/interactive-timeline/issues/32)
+  *  There is a video in a timeline cell.
+  *  The video is clickable.
+  *  The video opens in a small window, that overlays the timeline.
+  *  The video starts playing once a user clicked "Play".
+  *  There is "X" button for closing the small window.  
 
 #### **FR-15:** As a visitor, I want a "see more" button for cells that have a lot of content (more than 75 words), so I would not have to scroll long texts and this would seem more compact. [Issue #34](https://github.com/krlkngro/interactive-timeline/issues/34)
   *  There is a clickable "see more" text at the end of cell text.
   *  The cell shows hidden content once a user clicked "see more".
 
 #### **FR-16:** As a creator, I want to choose if there are dates or just lines shown on timeline at the places where new cells start, because sometimes the date is not important but only the sequence. [Issue #35](https://github.com/krlkngro/interactive-timeline/issues/35) 
-  *  There is a toggle button.
-  *  A user can choose on the toggle button "Show years" or "Show lines".  
+  *  There is a toggle button (Position is not decided yet).
+  *  A user can choose on the toggle button "Show years" or "Show lines".
+  *  The user choice is visible in a preview. 
   
 ## Packing cells
 #### **FR-17:** As a visitor, I want to be able pack-unpack all cells with one click, so I do not have to do it one-by-one. [Issue #36](https://github.com/krlkngro/interactive-timeline/issues/36)
