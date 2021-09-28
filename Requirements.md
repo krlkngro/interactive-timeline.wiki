@@ -97,10 +97,18 @@
   
 ## Packing cells
 #### **FR-17:** As a visitor, I want to be able pack-unpack all cells with one click, so I do not have to do it one-by-one. [Issue #36](https://github.com/krlkngro/interactive-timeline/issues/36)
-  *  
+  *  There is a button for packing-unpacking all cells with text "Pack/unpack all".
+  *  Once a user clicked the button all cells pack, if at least one cell is unpacked.
+  *  Once the user clicked the button all cells unpack, if all cells are packed.
 
 #### **FR-18:** As a visitor, I want to be able pack-unpack a cell, so after reading I could mark it to myself that this one is read. [Issue #37](https://github.com/krlkngro/interactive-timeline/issues/37)
+  *  There is a "Pack/Unpack" button next to each cell.
+  *  Once the user clicked the button the cell packs, if it was unpacked.
+  *  Once the user clicked the button the cell unpacks, if it was packed.
+
 #### **FR-19:** As a creator, I want to decide if a whole timeline is packed or unpacked by default, so the timeline could better match with a situation. [Issue #38](https://github.com/krlkngro/interactive-timeline/issues/38)
+  *  There is a toggle button with choices "Pack" and "Unpack" all cells by default.
+  *  The user choice is visible in a preview.
   
 # Non-functional
 #### **NFR-1:**  As an employee of UT, I want the timeline appearance to follow UT style requirements, so the timeline would fit the overall picture. 
