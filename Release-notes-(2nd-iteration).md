@@ -9,7 +9,12 @@
     * Edit existing event on editor tab
     * Delete existing event on editor tab
     * Possibility to form text in cell editor
+    * Option to add text to event label in cell editor
+    * Initial possibility to rearrange events by choosing order number in cell editor
     * Choose general timeline options on settings tab
+      * Choose event label type on timeline
+      * Choose space between events on timeline (doesn't correspond with preview yet)
+      * Choose wheter events are packed/unpacked on timeline (doesn't correspond with preview yet)
     * See created events on preview window 
     * Save created timeline in a file
 
