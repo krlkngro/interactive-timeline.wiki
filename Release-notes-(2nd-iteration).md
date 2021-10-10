@@ -1,6 +1,7 @@
 # UT Timeline Creator
 
 **Version:** ...
+
 **Date:** 11th October 2021
 
 ## New Features
