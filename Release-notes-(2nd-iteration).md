@@ -15,25 +15,27 @@
     3. Delete existing event on editor tab
         a. 'Sündmused' tab ('Events' tab) > 'Kustuta' ('Delete)
 
-    4. Possibility to form text in cell editor
+    4. Possibility to format text in cell editor
 
-    5. Option to add text to event label in cell editor
+    5. Option to add text to event label in cell editor (doesn't correspond with preview yet)
         a. Lisa uus sündmus ('Add new event') > 'Sündmuse tähis ajajoonel' ('Event label on timeline')
 
     6. Initial possibility to rearrange events by choosing order number in cell editor
         a. Lisa uus sündmus ('Add new event') > 'Sündmuse järjekorranumber' ('Event order number')
 
-    7. Choose general timeline options on settings tab ('Sätted' tab)
-        a. Choose event label type on timeline (doesn't correspond with preview yet)
+    7. Choose general timeline options on settings tab ('Sätted' tab) (settings don't correspond with preview yet)
+        a. Choose event label type on timeline 
            ('Sündmuse märgis ajajoonel' > 'Joon' ('Line'), 'Tekst' ('Text')  or 'Punkt' ('Dot')
-        b. Choose space between events on timeline ('Südmuste vahe ajajoonel') (doesn't correspond with preview yet)
-        c. Choose wheter events are packed/unpacked on timeline ('Sündmused kokku pakitud') (doesn't correspond with preview yet)
+        b. Choose space between events on timeline ('Südmuste vahe ajajoonel') 
+        c. Choose wheter events are packed/unpacked on timeline ('Sündmused kokku pakitud') 
 
     8. See created events on preview window 
+        a. 'Eelvaade' ('Preview') > 'Kuva eelvaade' ('Display preview')
+        b. Preview refreshing is not automatic yet. Click 'Kuva eelvaade' again to refresh preview window.
 
     9. Save created timeline in a file
         a. 'File' > 'Salvesta ajajoon' ('Save timeline')
-        b. Timeline can be seen in a browser by clicking on _timeline.html_ file in 'Result' folder
+        b. Timeline can be seen in a browser by clicking on timeline.html file in 'Result' folder
 
 
 ## How to execute the program
