@@ -6,7 +6,8 @@
 
 ## New Features
     1. Add event to timeline on editor tab
-        a. 'Alusta uut ajajoont' ('Start new timeline) > 'Sündmused' tab ('Events' tab) > Lisa uus sündmus ('Add new event')
+        a. 'Alusta uut ajajoont' ('Start new timeline) > 'Sündmused' tab ('Events' tab) 
+            > Lisa uus sündmus ('Add new event')
     
     2. Edit existing event on editor tab
         a. 'Sündmused' tab ('Events' tab) > 'Muuda' ('Edit')
@@ -36,8 +37,8 @@
 
 
 ## How to execute the program
-    1. Download _interactive-timeline-???.exe_ file from [HERE](https://github.com/krlkngro/interactive-timeline/releases)
-    2. Install application
-    3. Locate created _interactive-timeline_ folder (location was chosen during installation)
-    4. Execute the program by clicking on _interactive-timeline.exe_ file (might need to Run as Administrator)
+   1. Download _interactive-timeline-???.exe_ file from [HERE](https://github.com/krlkngro/interactive-timeline/releases) (Under 'Assets')
+   2. Install application
+   3. Locate created _interactive-timeline_ folder (location was chosen during installation)
+   4. Execute the program by clicking on _interactive-timeline.exe_ file (might need to be Run as Administrator)
     
