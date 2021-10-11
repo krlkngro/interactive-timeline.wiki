@@ -6,21 +6,38 @@
 
 ## New Features
     1. Add event to timeline on editor tab
+        a. 'Alusta uut ajajoont' ('Start new timeline) > 'Sündmused' tab ('Events' tab) > Lisa uus sündmus ('Add new event')
+    
     2. Edit existing event on editor tab
+        a. 'Sündmused' tab ('Events' tab) > 'Muuda' ('Edit')
+    
     3. Delete existing event on editor tab
+        a. 'Sündmused' tab ('Events' tab) > 'Kustuta' ('Delete)
+
     4. Possibility to form text in cell editor
+
     5. Option to add text to event label in cell editor
+        a. Lisa uus sündmus ('Add new event') > 'Sündmuse tähis ajajoonel' ('Event label on timeline')
+
     6. Initial possibility to rearrange events by choosing order number in cell editor
-    7. Choose general timeline options on settings tab
-      7a. Choose event label type on timeline
-      7b. Choose space between events on timeline (doesn't correspond with preview yet)
-      7c. Choose wheter events are packed/unpacked on timeline (doesn't correspond with preview yet)
+        a. Lisa uus sündmus ('Add new event') > 'Sündmuse järjekorranumber' ('Event order number')
+
+    7. Choose general timeline options on settings tab ('Sätted' tab)
+        a. Choose event label type on timeline (doesn't correspond with preview yet)
+           ('Sündmuse märgis ajajoonel' > 'Joon' ('Line'), 'Tekst' ('Text')  or 'Punkt' ('Dot')
+        b. Choose space between events on timeline ('Südmuste vahe ajajoonel') (doesn't correspond with preview yet)
+        c. Choose wheter events are packed/unpacked on timeline ('Sündmused kokku pakitud') (doesn't correspond with preview yet)
+
     8. See created events on preview window 
+
     9. Save created timeline in a file
+        a. 'File' > 'Salvesta ajajoon' ('Save timeline')
+        b. Timeline can be seen in a browser by clicking on _timeline.html_ file in 'Result' folder
+
 
 ## How to execute the program
-    1. 
-    2.
-    3.
-    4.
-    5.
+    1. Download _interactive-timeline-???.exe_ file from [HERE](https://github.com/krlkngro/interactive-timeline/releases)
+    2. Install application
+    3. Locate created _interactive-timeline_ folder (location was chosen during installation)
+    4. Execute the program by clicking on _interactive-timeline.exe_ file (might need to Run as Administrator)
+    
