@@ -57,27 +57,28 @@
 
 #### **FR-8:** As a creator, I want to delete already saved, so I can get rid of unwanted content. [Issue #29](https://github.com/krlkngro/interactive-timeline/issues/29) [Issue #50](https://github.com/krlkngro/interactive-timeline/issues/50)
   *  There is a delete button next to each cell.
-  *  Clicking on the button asks for confirmation.
+  *  Clicking on the button asks for confirmation. [Issue #84](https://github.com/krlkngro/interactive-timeline/issues/84)
   *  Deleted cell disappears from a list of cells.
   *  Deleted cell disappears from a preview.
 
-#### **FR-9:** As a creator, I want to have the opportunity to rearrange some cells, so I do not have to insert them from the start in the sequence I would like to see them. [Issue #33](https://github.com/krlkngro/interactive-timeline/issues/33) [Issue #76](https://github.com/krlkngro/interactive-timeline/issues/76) [Issue #77](https://github.com/krlkngro/interactive-timeline/issues/77)
-  *  There is a checkbox, where a user can choose that he/she wants to queue cells by himself/herself.
-  *  There are arrows next to each cells so the user can change positions of the cells.
-  *  Cells swap places.
+#### **FR-9:** As a creator, I want to have the opportunity to rearrange some cells, so I do not have to insert them from the start in the sequence I would like to see them. [Issue #33](https://github.com/krlkngro/interactive-timeline/issues/33) [Issue #76](https://github.com/krlkngro/interactive-timeline/issues/76) [Issue #77](https://github.com/krlkngro/interactive-timeline/issues/77) [Issue 81](https://github.com/krlkngro/interactive-timeline/issues/81)
+  *  There is an order number field in cell editor.
+  *  Creating/editing event will insert new event in correct place.
+  *  Existing events on event editor are draggable.
+  *  Dragging and dropping an event will change the order of events.
   *  The changes of rearranging cells are visible in a preview.
   
 ## Working with saved timeline
-#### **FR-10:** As a creator, I want to save the created timeline in a file, so I can use the timeline in my webpage. [Issue #24](https://github.com/krlkngro/interactive-timeline/issues/24)
+#### **FR-10:** As a creator, I want to save the created timeline in a file, so I can use the timeline in my webpage. [Issue #24](https://github.com/krlkngro/interactive-timeline/issues/24) [Issue #78](https://github.com/krlkngro/interactive-timeline/issues/78)
   *  There is a "Save" button for saving current timeline in the program toolbar.
   *  A file manager opens once a user clicked "Save" button.
-  *  In the file manager the user can choose where to save timeline.
-  *  After saving timeline related files appear in a given folder.
-  *  A notification windows opens after the timeline was successfully saved.
+  *  In the file manager the user can choose where to save timeline. [Issue #85](https://github.com/krlkngro/interactive-timeline/issues/85)
+  *  After saving timeline related files appear in a given folder. 
+  *  A notification windows opens after the timeline was successfully saved. [Issue #86](https://github.com/krlkngro/interactive-timeline/issues/86)
 
 #### **FR-11:** As a creator, I want to open the saved timeline, so I can edit it. [Issue #25](https://github.com/krlkngro/interactive-timeline/issues/25) [Issue #72](https://github.com/krlkngro/interactive-timeline/issues/72)
   *  There is a "Open" button for open files in the program toolbar.
-  *  A file manager opens once a user clicked "Open" button.
+  *  A file manager opens once a user clicked "Open" button. [Issue #87](https://github.com/krlkngro/interactive-timeline/issues/87)
   *  The user choose a saved timeline location.
   *  Opened timeline is visible in a preview.
   *  Opened time is editable in the program.
@@ -110,7 +111,7 @@
   *  The cell shows hidden content once a user clicked "see more".
 
 #### **FR-16:** As a creator, I want to choose if there are dates or just lines shown on timeline at the places where new cells start, because sometimes the date is not important but only the sequence. [Issue #35](https://github.com/krlkngro/interactive-timeline/issues/35) [Issue #40](https://github.com/krlkngro/interactive-timeline/issues/41)
-  *  There is a toggle button (Position is not decided yet).
+  *  There is an option in settings.
   *  A user can choose on the toggle button "Show years" or "Show lines".
   *  The user choice is visible in a preview. 
   
@@ -126,7 +127,7 @@
   *  Once the user clicked the button the cell unpacks, if it was packed.
 
 #### **FR-19:** As a creator, I want to decide if a whole timeline is packed or unpacked by default, so the timeline could better match with a situation. [Issue #38](https://github.com/krlkngro/interactive-timeline/issues/38) [Issue #40](https://github.com/krlkngro/interactive-timeline/issues/41)
-  *  There is a toggle button with choices "Pack" and "Unpack" all cells by default.
+  *  There is a toggle button with choices "Pack" and "Unpack" all cells by default in settings.
   *  The user choice is visible in a preview.
   
 # Non-functional
