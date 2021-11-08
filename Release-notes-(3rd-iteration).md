@@ -44,8 +44,6 @@
     4. When opening a timeline from a different directory than result directory, saving it and then start a
        new timeline without closing the program > We will overwrite that previous timeline instead of saving 
        the new timeline to result folder
-    5. After saving the timeline, we will still ask confirmation to close program > We should only ask confirmation 
-       when changes have not been saved
 
 ## How to execute the program
    1. Download _interactive-timeline-21.11.104.exe_ file from [HERE](https://github.com/krlkngro/interactive-timeline/releases/tag/iteration-3) (Under 'Assets')
