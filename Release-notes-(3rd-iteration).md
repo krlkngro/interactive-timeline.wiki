@@ -12,14 +12,15 @@
     2. Edit picture size (has known bugs)
         a. 'Sündmused' tab ('Events' tab) > Lisa uus sündmus ('Add new event') >
             > Click 'Picture' button > Choose picture file from computer > 
-              There should be a blue dot that can be moved
+            > Click on picture > There should be a blue dot that can be moved
     
     3. Confirmation when deleting existing event on editor tab
-        a. 'Sündmused' tab ('Events' tab) > 'Kustuta' ('Delete) > Confirm deletion > 
-           'Kustuta' ('Delete') or 'Katkesta' ('Cancel')
+        a. 'Sündmused' tab ('Events' tab) > Choose existing event > 'Kustuta' ('Delete) button 
+           > Confirm deletion message appears > 'Kustuta' ('Delete') or 'Katkesta' ('Cancel')
 
     4. Confirmation when closing program
-        a. Close program > Confirmation message > 'Salvesta ja jätka' ('Save and continue'),
+        a. 'Alusta uut ajajoont' ('Start new timeline') or 'Ava salvestatud ajajoon' ('Open saved timeline') 
+            > Close program > Confirmation message appears > 'Salvesta ja jätka' ('Save and continue'),
            'Jätka' ('Continue') or 'Katkesta' ('Cancel')
 
     5. Update preview automatically
@@ -27,14 +28,16 @@
            update preview window
 
     6. Open saved timeline
-        a. 'Ava salvestatud ajajoon' ('Open saved timeline') > Choose data.js file from result folder
+        a. 'Ava salvestatud ajajoon' ('Open saved timeline') > Choose data.js file from folder that
+           contains all other necessary files (timeline.html, timelineGenerator.js, style.css)
 
     7. 'See More' button on timeline preview
-        a. When event cell has too much information the 'See More' button will open the cell up
+        a. When event cell has too much information the 'See More' button will display the full cell
+           content in a modal
 
 ## Known bugs
     1. Sometimes picture sizing button doesn't appear (most of the time it can be found when fullscreening the 
-       program and looking at the right side of the picture).
+       program and looking at the right side of the picture)
 
 ## How to execute the program
    1. Download _interactive-timeline-**....**.exe_ file from [HERE]() (Under 'Assets')
