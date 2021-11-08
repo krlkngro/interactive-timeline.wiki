@@ -1,6 +1,6 @@
 # UT Timeline Creator
 
-**Version:** iteration-3 (.........)
+**Version:** iteration-3 (21.11.101)
 
 **Date:** 8th November 2021
 
@@ -41,9 +41,12 @@
     2. On occasion the 'Insert Image' button doesn't appear
     3. Currenty we see the 'See more' button on every event cell > We should only show it when cell content
        is overflowing
+    4. When opening a timeline from a different directory than result directory, saving it and then start a
+       new timeline without closing the program > We will overwrite that previous timeline instead of saving 
+       the new timeline to result folder
 
 ## How to execute the program
-   1. Download _interactive-timeline-**....**.exe_ file from [HERE]() (Under 'Assets')
+   1. Download _interactive-timeline-21.11.101.exe_ file from [HERE](https://github.com/krlkngro/interactive-timeline/releases/tag/iteration-3) (Under 'Assets')
    2. Install application
    3. Locate created _interactive-timeline_ folder (location was chosen during installation)
    4. Execute the program by clicking on _interactive-timeline.exe_ file (might need to be Run as Administrator)
