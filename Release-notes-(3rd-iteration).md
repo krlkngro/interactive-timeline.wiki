@@ -11,16 +11,20 @@
     
     2. Edit picture size (has known bugs)
         a. 'Sündmused' tab ('Events' tab) > Lisa uus sündmus ('Add new event') >
-            > Click 'Picture' button > Choose picture file from computer > There should be a blue dot that can be moved
+            > Click 'Picture' button > Choose picture file from computer > 
+              There should be a blue dot that can be moved
     
     3. Confirmation when deleting existing event on editor tab
-        a. 'Sündmused' tab ('Events' tab) > 'Kustuta' ('Delete) > Confirm deletion > 'Kustuta' ('Delete') or 'Katkesta' ('Cancel')
+        a. 'Sündmused' tab ('Events' tab) > 'Kustuta' ('Delete) > Confirm deletion > 
+           'Kustuta' ('Delete') or 'Katkesta' ('Cancel')
 
     4. Confirmation when closing program
-        a. Close program > Confirmation message > 'Salvesta ja jätka' ('Save and continue'), 'Jätka' ('Continue') or 'Katkesta' ('Cancel')
+        a. Close program > Confirmation message > 'Salvesta ja jätka' ('Save and continue'),
+           'Jätka' ('Continue') or 'Katkesta' ('Cancel')
 
     5. Update preview automatically
-        a. Open preview window > Saving, editing, deleting an event and saving settings will update preview window
+        a. Open preview window > Saving, editing, deleting an event and saving settings will 
+           update preview window
 
     6. Open saved timeline
         a. 'Ava salvestatud ajajoon' ('Open saved timeline') > Choose data.js file from result folder
