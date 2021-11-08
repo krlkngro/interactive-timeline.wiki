@@ -38,6 +38,7 @@
 ## Known bugs
     1. Sometimes picture sizing button doesn't appear (most of the time it can be found when fullscreening the 
        program and looking at the right side of the picture)
+    2. On occasion the 'Insert Image' button doesn't appear
 
 ## How to execute the program
    1. Download _interactive-timeline-**....**.exe_ file from [HERE]() (Under 'Assets')
