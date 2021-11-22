@@ -1,8 +1,46 @@
 # Project to review: Port Booker
 
 ## Installation test
+There were no problems with running the application. Instructions for running the applications from source code were clear.
+ 
+Currently, when running the application from source code, Cypress is installed two times. @vue/cli-plugin-e2e-cypress installs version 3.8.3, and then later a newer version 8.7.0 is installed. 
 
 ## Code review
+
+The code is well structured. Front-end and back end are separated into different repositories.
+
+Blocks of code are properly formatted and separated. No inefficient code or antipatterns were found. More comments would always be better, but generally code was easy to read and understandable.
+
+HTML is clean and well structured. It is possible to improve CSS generalizing classes. For example add “blue” and “white”, “mid-text” and “bold-text” classes and after combine and pair them in HTML. So if you would like to change your design, you do not need to change the color and text size multiple times.
+For example:
+
+> .white {
+>     color: #EEF4F8;
+> }
+
+> .blue {
+>     color: #24305E;
+> }
+
+> .mid-text {
+>     font-size: 18px;
+> }
+
+> .bold-text {
+>     font-weight: bold;
+>     font-size: 20px;
+> }
+
+> <'div class="white mid-text">
+> </div>
+
+> <'div class="blue mid-text">
+> </div>
+
+
+#### Bug found
+ApplyForAccount.vue creates a new PortService, in which it uses “this.alt” (and “this.mobile”) as a parameter. However, “this.alt” (and “this.mobile”)  is not defined anywhere in the file, which means that it has value “undefined”, which causes the error “Function DocumentReference.set() called with invalid data. Unsupported field value: undefined (found in field alt in document portApplications/Saaga Port)” when calling the function addPortApplication().
+Also, after that is done (which fails), it would push the route “/admin/login”, which I can’t see defined anywhere (and indeed, modifying the code so that the addPortApplication succeeds causes the user to be directed to a 404 not found page)
 
 ## Acceptance test
 Acceptance tests are based on 3rd iteration [release notes](https://bitbucket.org/portbooker/portbooker/wiki/Release%20notes).
