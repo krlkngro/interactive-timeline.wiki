@@ -7,7 +7,7 @@ Currently, when running the application from source code, Cypress is installed t
 
 ## Code review
 
-The code is well structured. Front-end and back end are separated into different repositories.
+The code is well structured. Front-end and back end are separated into different folders.
 
 Blocks of code are properly formatted and separated. No inefficient code or antipatterns were found. More comments would always be better, but generally code was easy to read and understandable.
 
