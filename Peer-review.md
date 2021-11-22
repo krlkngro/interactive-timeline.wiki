@@ -48,17 +48,16 @@ Acceptance tests are based on 3rd iteration [release notes](https://bitbucket.or
 ### Overall
 * Intuitive to use.
   #### Bugs and improvements
-  * Not all errors are informative for a user. For example, if I try to log in with an email that does not exist, the error is “Firebase: There is no user record corresponding to this identifier. The user may have been deleted. (auth/user-not-found).”
-  * Appearance of errors is not consistent.
+  * Not all errors are informative for a user. For example, if I try to log in without entering a password (leaving the field blank), the error is “Firebase: An internal AuthError has occurred. (auth/internal-error).”
+  * Appearance of validation errors is not consistent (some are alerts, some are not).
 
 ### Log in and log out
 * Users can log in with registered credentials.
 * Logging in and logging out is intuitive.
 * Cool design with moving waves.
   #### Bugs and improvements
-  * It is hard to understand, on which page I am, for boat owners or for port captains, because they look almost identical.
+  * It is hard to understand which page I am on, for boat owners or for port captains, because they look almost identical.
   * Cannot go back to boat owners log in page from port captains log in page.
-  * Next time it would be perfect, if there are some test accounts created.
   * Text “Forgot your password” should also have underline, like others links at the page.
 
 ### Registration
