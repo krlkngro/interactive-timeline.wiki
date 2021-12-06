@@ -34,21 +34,24 @@
         a. Settings tab ('Sätted' tab) > 'Loe rohkem' ('Read more') text field
 
     7. Choose timeline destination folder when saving
-        a. 'File' > 'Salvesta ajajoon' ('Save timeline') > ??????????????
+        a. 'File' > 'Salvesta uude kausta' ('Save timeline in a new folder') > Choose destination folder > 
+            Save
 
 ## Fixed bugs
     1. Picture sizing during event creation.
     2. Show 'Read more' button only when cell content is overflowing.
     3. Opening existing timeline will also update settings.
-    4. Saving won't overwrite existing timeline file when correct destination is chosen. ???????
-    5. ????
+    4. Saving won't overwrite existing timeline file when correct destination is chosen.
 
 ## Known bugs
     1. When the cursor is left for the first character of the text as shown in the image below, when pushing 
        the left arrow, the tab switches to Settings (Sätted) (can switch back to event editor with right arrow 
        key). This small bug cannot be easily fixed without disabling arrow keys inside editor.
-    2. On occasion the 'Insert Image' button doesn't appear. ?????
-    3. ???
+    2. On very rare occasion the 'Insert Image' button doesn't appear.
+    3. Sometimes image sizing button appears in wrong places. Should appear in the bottom left corner, usually 
+       appears on the left side, but not at the corner.
+    4. On very rare occasion the editor control replacements fail (Removed buttons stay, added buttons don't 
+       appear).
 
 
 ## How to execute the program
