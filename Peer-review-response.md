@@ -22,7 +22,7 @@ Blocks of code are properly formatted and separated. Some methods are very long 
 
 IntelliJ IDEA tool SpotBugs found 17 bugs from your code of which 15 are 'of concern' and 2 are 'troubling'. From the 'of concern' bugs, many reference 'misuse of static fields' or 'storing reference to mutable object'. Maybe making your window instances extend Singleton class will fix this problem? 'Troubling' bugs are not concerning and irrelevant in the code context of your code, but still interesting to check through (Possible NullPointer dereference in App.java lines 304-309).
 > **Response:**
-> No action was taken, because the result would not be worth the effort to refactor everything.
+> No action was taken, because found bugs were not critical.
 
 ## Acceptance test
 Acceptance tests are based on the release notes of iteration 3.
