@@ -32,12 +32,11 @@
 #### **FR-5:** As a creator, I want to add videos into cells, so I can add more illustrative content. [Issue #27](https://github.com/krlkngro/interactive-timeline/issues/27)
   *  There is a button for adding videos in a cell editor. [Issue #73](https://github.com/krlkngro/interactive-timeline/issues/73)
   *  A window opens once the user clicked the button.
-  *  There is a "Select video" button.
-  *  A file manager opens once the user clicked "Select video" button.
-  *  There is a textfield for entering a title of the picture.
-  *  There is a "Save" button for inserting picture in the cell editor.
+  *  There is a text field for the embed code of the Youtube video.
+  *  There is a "Save" button for inserting video in the cell editor.
   *  The user can choose the video he/she needs.
   *  After saving added video is playable in a preview.
+Changed to only add Youtube videos after confirming with client.
 
   
 ## Editing timeline structure  
@@ -102,9 +101,7 @@
 #### **FR-14:** As a visitor, I want the videos to play correctly, so I can watch and pause it without problems. [Issue #32](https://github.com/krlkngro/interactive-timeline/issues/32)
   *  There is a video in a timeline cell.
   *  The video is clickable.
-  *  The video opens in a small window, that overlays the timeline.
-  *  The video starts playing once a user clicked "Play".
-  *  There is "X" button for closing the small window.  
+  *  The video starts playing once a user clicked "Play". 
 
 #### **FR-15:** As a visitor, I want a "see more" button for cells that have a lot of content (more than 75 words), so I would not have to scroll long texts and this would seem more compact. [Issue #34](https://github.com/krlkngro/interactive-timeline/issues/34)
   *  There is a clickable "see more" text at the end of cell text. [Issue #71](https://github.com/krlkngro/interactive-timeline/issues/71)
