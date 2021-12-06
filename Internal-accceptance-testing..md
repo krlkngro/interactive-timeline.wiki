@@ -69,3 +69,7 @@ Close the program.
 ### Covered use cases:
 
 All under FR-1 - FR-5.
+
+### Bugs found:
+
+None.
