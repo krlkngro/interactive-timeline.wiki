@@ -1,6 +1,6 @@
 # UT Timeline Creator
 
-**Version:** iteration-4 (version nr???)
+**Version:** iteration-4 (21.12.174)
 
 **Date:** 6th December 2021
 
@@ -55,7 +55,7 @@
 
 
 ## How to execute the program
-   1. Download _interactive-timeline-?????????.exe_ file from [HERE](????) (Under 'Assets')
+   1. Download _interactive-timeline-21.12.174.exe_ file from [HERE](https://github.com/krlkngro/interactive-timeline/releases/tag/iteration-4) (Under 'Assets')
    2. Install application
    3. Locate created _interactive-timeline_ folder (location was chosen during installation)
    4. Execute the program by clicking on _interactive-timeline.exe_ file (might need to be Run as Administrator)
