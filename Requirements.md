@@ -29,14 +29,14 @@
   *  After saving added picture is visible in a preview.
 
 
-#### **FR-5:** As a creator, I want to add videos into cells, so I can add more illustrative content. [Issue #27](https://github.com/krlkngro/interactive-timeline/issues/27)
+#### **FR-5:** As a creator, I want to add videos into cells, so I can add more illustrative content. [Issue #27](https://github.com/krlkngro/interactive-timeline/issues/27) - Changed to only add Youtube videos after confirming with client.
   *  There is a button for adding videos in a cell editor. [Issue #73](https://github.com/krlkngro/interactive-timeline/issues/73)
   *  A window opens once the user clicked the button.
   *  There is a text field for the embed code of the Youtube video.
   *  There is a "Save" button for inserting video in the cell editor.
   *  The user can choose the video he/she needs.
   *  After saving added video is playable in a preview.
-Changed to only add Youtube videos after confirming with client.
+
 
   
 ## Editing timeline structure  
