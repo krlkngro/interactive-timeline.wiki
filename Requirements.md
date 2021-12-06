@@ -22,7 +22,6 @@
   *  There is a button for adding pictures in a cell editor. [Issue #66](https://github.com/krlkngro/interactive-timeline/issues/66) 
   *  A window opens once the user clicked the button.
   *  There is a "Select picture" button.
-  *  There is a textfield for entering a title of the picture. [Issue #67](https://github.com/krlkngro/interactive-timeline/issues/67)
   *  There is a "Save" button for inserting picture in the cell editor.
   *  A file manager opens once the user clicked "Select picture" button.
   *  The user can choose the picture he/she needs.
