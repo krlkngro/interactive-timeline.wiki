@@ -1,0 +1,6 @@
+We are quite happy with our project lifecycle. Our team worked well together and our communication was really good. We had weekly meetings to discuss decisions and problems, we also had a chat where we could decide urgent matters. Everyone on the team contributed to create a working application for our client.
+
+Overall our project went well and there isn't much we would do differently. The development of some functionalities was postponed to later iterations since they turned out to be more difficult than initially estimated. It was slightly hard to estimate functionalities that we had never done before, it's something we have now learned. 
+We also changed one of the requirements later on, because we had a small miscommunication with our client. We had initially planned on implementing adding videos from file and Youtube link, but ended on implementing only adding videos from Youtube. Our client confirmed that adding videos from file was not necessary.
+
+Our client plans to use our application herself and distribute it in the Department of Scandinavian Studies at University of Tartu. Later on, it can also be shared with other University of Tartu departments.
