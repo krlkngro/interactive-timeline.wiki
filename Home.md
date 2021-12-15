@@ -13,3 +13,5 @@ Welcome to the UT Timeline Creator wiki!
 [[Peer review|https://github.com/krlkngro/interactive-timeline/wiki/Peer-review]]
 
 [[Peer review response|https://github.com/krlkngro/interactive-timeline/wiki/Peer-review-response]]
+
+[[Project summary|https://github.com/krlkngro/interactive-timeline/wiki/Project-summary]]
